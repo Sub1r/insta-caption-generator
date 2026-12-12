@@ -1,0 +1,411 @@
+/* === Caption Studio — Sage & Cream SaaS Theme === */
+
+/* Subtle warm-cream to soft-mint gradient across the main workspace */
+[data-testid="stAppViewContainer"],
+.stApp {
+    background: linear-gradient(135deg, #FBF9F5 0%, #EDF6F2 100%);
+    color: #1F2933;
+}
+
+/* Hide Streamlit chrome: header decoration, deploy button, toolbar, and footer */
+#MainMenu,
+header[data-testid="stHeader"],
+[data-testid="stDecoration"],
+[data-testid="stToolbar"],
+[data-testid="stAppDeployButton"],
+[data-testid="stStatusWidget"],
+footer {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+}
+
+/* Tighten top and horizontal workspace padding */
+[data-testid="stMainBlockContainer"] {
+    padding-top: 1.1rem !important;
+    padding-bottom: 2.2rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+    max-width: 1440px;
+}
+
+/* Crisp white card styling for bordered Streamlit containers */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #FFFFFF;
+    border-radius: 16px !important;
+    border: 1px solid #E5EAE7 !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    padding: 1.25rem !important;
+}
+
+/* Top navigation bar */
+[class*="st-key-top_nav"] {
+    background: #FFFFFF !important;
+    border-radius: 14px !important;
+    border: 1px solid #E5EAE7 !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03) !important;
+    padding: 0.65rem 1.25rem !important;
+    margin-bottom: 0.75rem !important;
+}
+
+.top-nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 1rem;
+    line-height: 1.4;
+    padding-top: 0.25rem;
+}
+
+.brand-title {
+    font-weight: 700;
+    color: #1F2933;
+    letter-spacing: -0.01em;
+}
+
+.brand-sep {
+    color: #CBD5E1;
+}
+
+.brand-sub {
+    color: #64748B;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+/* Active / selected caption card mint tint */
+[class*="st-key-card_selected_"] {
+    background: #ECF7F2 !important;
+    border: 1.5px solid #88C0B0 !important;
+    box-shadow: 0 6px 18px rgba(82, 140, 126, 0.09) !important;
+}
+
+[class*="st-key-card_option_"] {
+    background: #FFFFFF !important;
+    border: 1px solid #E5EAE7 !important;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+[class*="st-key-card_option_"]:hover {
+    border-color: #B8CDC4 !important;
+}
+
+/* Primary Generate button */
+button[kind="primary"],
+[data-testid="stBaseButton-primary"] {
+    background-color: #528C7E !important;
+    border-color: #528C7E !important;
+    color: #FFFFFF !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    padding: 0.55rem 1rem !important;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+button[kind="primary"]:hover,
+[data-testid="stBaseButton-primary"]:hover {
+    background-color: #43766A !important;
+    border-color: #43766A !important;
+    color: #FFFFFF !important;
+}
+
+/* Secondary & popover buttons */
+button[kind="secondary"],
+[data-testid="stBaseButton-secondary"],
+[data-testid="stPopover"] > button {
+    border-radius: 9px !important;
+    border: 1px solid #DCE4E0 !important;
+    background-color: #FFFFFF !important;
+    color: #1F2933 !important;
+    font-weight: 500 !important;
+}
+
+button[kind="secondary"]:hover,
+[data-testid="stBaseButton-secondary"]:hover,
+[data-testid="stPopover"] > button:hover {
+    border-color: #88C0B0 !important;
+    background-color: #F6FBF8 !important;
+    color: #2E5A4F !important;
+}
+
+/* Dashed file uploader dropzone */
+[data-testid="stFileUploaderDropzone"] {
+    border: 1.5px dashed #B9CEC5 !important;
+    border-radius: 12px !important;
+    background-color: #FAFDFB !important;
+    padding: 1rem !important;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    border-color: #528C7E !important;
+    background-color: #F2F9F6 !important;
+}
+
+.upload-thumb-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px dashed #B9CEC5;
+    border-radius: 12px;
+    background: #FAFDFB;
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.upload-thumb-img {
+    max-height: 150px;
+    max-width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+}
+
+.upload-thumb-name {
+    margin-top: 0.4rem;
+    font-size: 0.75rem;
+    color: #64748B;
+}
+
+/* Text inputs & text areas */
+[data-testid="stTextArea"] textarea,
+[data-testid="stTextInput"] input {
+    border-radius: 10px !important;
+    border-color: #DCE4E0 !important;
+    background-color: #FAFDFB !important;
+}
+
+[data-testid="stTextArea"] textarea:focus,
+[data-testid="stTextInput"] input:focus {
+    border-color: #528C7E !important;
+    box-shadow: 0 0 0 1px #528C7E !important;
+}
+
+/* Section & step headers */
+.step-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+    margin: 0.45rem 0 0.35rem 0;
+}
+
+.card-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.65rem;
+}
+
+.card-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #1F2933;
+}
+
+.mint-badge {
+    display: inline-block;
+    background: #E2F3EC;
+    color: #31685B;
+    border: 1px solid #BCE0D2;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* Caption body & hashtag pill chips */
+.caption-option-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #1F2933;
+    margin-bottom: 0.45rem;
+}
+
+.caption-body-text {
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: #27323D;
+    white-space: pre-wrap;
+    margin-bottom: 0.65rem;
+}
+
+.hashtag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0.35rem 0 0.6rem 0;
+}
+
+.hashtag-chip {
+    display: inline-block;
+    background: #F4F6F8;
+    border: 1px solid #E2E8F0;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 0.78rem;
+    color: #334155;
+    font-weight: 500;
+}
+
+/* Inline HTML copy button */
+.copy-btn {
+    width: 100%;
+    height: 36px;
+    border-radius: 9px;
+    border: 1px solid #DCE4E0;
+    background: #FFFFFF;
+    color: #1F2933;
+    font-size: 0.84rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: all 0.15s ease;
+    font-family: inherit;
+}
+
+.copy-btn:hover {
+    border-color: #88C0B0;
+    background: #F6FBF8;
+    color: #2E5A4F;
+}
+
+.copy-btn.copied {
+    background: #ECF7F2;
+    border-color: #528C7E;
+    color: #2E5A4F;
+}
+
+/* Live Instagram preview card */
+.ig-card {
+    max-width: 360px;
+    margin: 0.25rem auto 0 auto;
+    background: #FFFFFF;
+    border: 1px solid #E6EBE8;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.ig-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-bottom: 1px solid #F1F5F3;
+}
+
+.ig-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #528C7E 0%, #88C0B0 100%);
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 0.82rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.ig-handle {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: #1F2933;
+}
+
+.ig-media {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #F3F5F4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.ig-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.ig-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #94A3B8;
+    font-size: 0.82rem;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.ig-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px 6px 12px;
+}
+
+.ig-actions-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ig-caption {
+    padding: 2px 12px 14px 12px;
+    font-size: 0.83rem;
+    line-height: 1.48;
+    color: #27323D;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.ig-caption-muted {
+    color: #94A3B8;
+    font-style: italic;
+}
+
+/* Caption Score metrics */
+.score-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 0.35rem;
+}
+
+.score-item {
+    background: #F8FBFA;
+    border: 1px solid #E8EFEA;
+    border-radius: 12px;
+    padding: 0.7rem 0.6rem;
+    text-align: center;
+}
+
+.score-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #528C7E;
+    line-height: 1.2;
+}
+
+.score-value-neutral {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1F2933;
+    line-height: 1.2;
+}
+
+.score-label {
+    font-size: 0.74rem;
+    color: #64748B;
+    margin-top: 0.25rem;
+    font-weight: 500;
+}
