@@ -1,7 +1,6 @@
 # ✨ Caption Studio — AI Instagram Caption Generator
 
 ![Caption Studio Preview 1](assets/preview-1.png)
-![Caption Studio Preview 2](assets/preview-2.png)
 
 An AI-powered Instagram caption generator built with **Python**, **Streamlit**, and **LiteLLM**. Upload a photo or describe your post to generate tailored captions, hashtags, live Instagram feed previews, and engagement scores using your preferred LLM provider.
 
