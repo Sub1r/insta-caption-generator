@@ -30,14 +30,20 @@ insta-caption-generator/
 ├── utils.py               # Readability, engagement, and word count helpers
 ├── requirements.txt       # Python dependencies
 └── .env.example           # Environment variables template
+```
 
-Getting Started
-1. Clone the repository
-Bash
-git clone [https://github.com/Sub1r/insta-caption-generator.git](https://github.com/Sub1r/insta-caption-generator.git)
+---
+
+## Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Sub1r/insta-caption-generator.git
 cd insta-caption-generator
-2. Create a virtual environment & install dependencies
-Bash
+```
+
+### 2. Create a virtual environment & install dependencies
+```bash
 python -m venv .venv
 
 # Windows (PowerShell)
@@ -47,23 +53,29 @@ python -m venv .venv
 source .venv/bin/activate
 
 pip install -r requirements.txt
-3. Configure your API key (Optional)
-You can enter your API key directly in the app's API Settings menu, or pre-load it via a .env file:
+```
 
-Bash
+### 3. Configure your API key (Optional)
+You can enter your API key directly in the app's **API Settings** menu, or pre-load it via a `.env` file:
+
+```bash
 cp .env.example .env
-Add the key for whichever provider you want to use (e.g., GEMINI_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY, GROQ_API_KEY, or OPENROUTER_API_KEY). If you use Ollama, no API key is needed—just make sure Ollama is running locally (http://localhost:11434).
+```
 
-4. Run the app
-Bash
+Add the key for whichever provider you want to use (e.g., `GEMINI_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GROQ_API_KEY`, or `OPENROUTER_API_KEY`). If you use **Ollama**, no API key is needed—just make sure Ollama is running locally (`http://localhost:11434`).
+
+### 4. Run the app
+```bash
 streamlit run app.py
-The app will open in your browser at http://localhost:8501.
+```
 
-Tech Stack
-UI: Streamlit + custom CSS
+The app will open in your browser at `http://localhost:8501`.
 
-LLM Routing: LiteLLM
+---
 
-Data Validation: Pydantic
+## Tech Stack
 
-Image Handling: Pillow
+- **UI:** [Streamlit](https://streamlit.io/) + custom CSS
+- **LLM Routing:** [LiteLLM](https://docs.litellm.ai/)
+- **Data Validation:** [Pydantic](https://docs.pydantic.dev/)
+- **Image Handling:** [Pillow](https://python-pillow.org/)
